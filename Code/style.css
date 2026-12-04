@@ -1,0 +1,37 @@
+@font-face {
+    font-family: Anurati-Font;
+    src: url(Asset/anurati-regular.otf);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.Folio{
+   margin-top: 50px;
+   width: 100%;
+   font-family:"Anurati-Font";
+   position: absolute;
+   color: white;
+   font-size: 4rem;
+   transition: 0.3s ease-in-out;
+   text-decoration: none;
+   text-align: center;
+}
+.Folio:hover{
+   color: black;
+}
+
+ body{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(86, 86, 105);
+ }
+ .bg-video {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+ }
+ 
